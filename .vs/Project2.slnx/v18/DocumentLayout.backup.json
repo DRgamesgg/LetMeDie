@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zxc\\source\\repos\\Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|solutionrelative:Project2\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\Resource.rc||{177559E0-D141-11D0-92DF-00A0C9138C45}|,   b e g i n   \u011F\u011F\u011F\u011F\u011F\u011F*   w a v e   \u0086 9$  \u0022     ",
+      "RelativeMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|solutionrelative:Project2\\Resource.rc||{177559E0-D141-11D0-92DF-00A0C9138C45}|,   b e g i n   \u011F\u011F\u011F\u011F\u011F\u011F*   w a v e   \u0086 9$  \u0022     "
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\Resource.rc||{177559E0-D141-11D0-92DF-00A0C9138C45}|,   b e g i n   \u011F\u011F\u011F\u011F\u011F\u011F*   w a v e   \u0085 9$  \u0022     ",
+      "RelativeMoniker": "D:0:0:{922ADE03-E46A-4854-AF69-A5D6795168D9}|Project2\\Project2.vcxproj|solutionrelative:Project2\\Resource.rc||{177559E0-D141-11D0-92DF-00A0C9138C45}|,   b e g i n   \u011F\u011F\u011F\u011F\u011F\u011F*   w a v e   \u0085 9$  \u0022     "
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico",
+              "ToolTip": "C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-04-08T15:55:05.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileName.cpp",
+              "DocumentMoniker": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\FileName.cpp",
+              "RelativeDocumentMoniker": "Project2\\FileName.cpp",
+              "ToolTip": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\FileName.cpp",
+              "RelativeToolTip": "Project2\\FileName.cpp",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-07T19:04:40.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d7728c2-de0a-45b5-99aa-89b609dfde73}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Resource.rc - IDR_WAVE2 [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - RCDATA",
+              "DocumentMoniker": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\Resource.rc",
+              "RelativeDocumentMoniker": "Project2\\Resource.rc",
+              "ToolTip": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\Resource.rc - IDR_WAVE2 [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - RCDATA",
+              "RelativeToolTip": "Project2\\Resource.rc - IDR_WAVE2 [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - RCDATA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-08T15:36:11.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Resource.rc - IDR_WAVE1 [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - RCDATA",
+              "DocumentMoniker": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\Resource.rc",
+              "RelativeDocumentMoniker": "Project2\\Resource.rc",
+              "ToolTip": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\Resource.rc - IDR_WAVE1 [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - RCDATA",
+              "RelativeToolTip": "Project2\\Resource.rc - IDR_WAVE1 [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - RCDATA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-08T15:36:11.063Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
