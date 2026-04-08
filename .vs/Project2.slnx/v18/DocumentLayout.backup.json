@@ -25,7 +25,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -41,17 +41,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
-              "DocumentMoniker": "C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico",
-              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico",
-              "ToolTip": "C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
-              "RelativeToolTip": "..\\..\\..\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
-              "WhenOpened": "2026-04-08T15:55:05.056Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "FileName.cpp",
               "DocumentMoniker": "C:\\Users\\zxc\\source\\repos\\Project2\\Project2\\FileName.cpp",
@@ -62,6 +51,17 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-04-07T19:04:40.866Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico",
+              "ToolTip": "C:\\Users\\zxc\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\81d3108a7b68e347611dcbe0ce443640.ico -  [\u0420\u0443\u0441\u0441\u043A\u0438\u0439 (\u0420\u043E\u0441\u0441\u0438\u044F)] - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-04-08T15:55:05.056Z"
             },
             {
               "$type": "Bookmark",
